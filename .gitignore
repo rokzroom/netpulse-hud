@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Runtime & Secrets (never commit local DB, JWT secret, PIN hash, or ARP cache)
+data/
+*.db
+*.sqlite
+.netpulse_secret
+.netpulse_pin
+
+# OS / Editors
+.DS_Store
+.vscode/
+.idea/
