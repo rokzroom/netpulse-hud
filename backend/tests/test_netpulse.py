@@ -79,8 +79,8 @@ def test_auth_and_device_control_api():
     # Wrong PIN rejected
     assert client.post("/api/auth/login", json={"pin": "0000"}).status_code == 401
 
-    # Default PIN 1337 succeeds
-    res = client.post("/api/auth/login", json={"pin": "1337"})
+    # Default PIN 1984 succeeds
+    res = client.post("/api/auth/login", json={"pin": "1984"})
     assert res.status_code == 200
     token = res.json()["token"]
 

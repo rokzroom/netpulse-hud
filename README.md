@@ -35,7 +35,7 @@ sudo ./start.sh
 ```
 
 Open the printed **Mobile URL** (`http://<your-mac-lan-ip>:8440`) on your phone or `http://127.0.0.1:8440` locally.
-Default access PIN: **`1337`** (changeable in **Settings**).
+Default access PIN: **`1984`** (changeable in **Settings**).
 
 ## Tech Stack
 

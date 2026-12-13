@@ -15,7 +15,7 @@ PIN_PATH = DATA_DIR / ".netpulse_pin"
 
 DEFAULT_PORT = int(os.environ.get("NETPULSE_PORT", "8440"))
 BIND_HOST = os.environ.get("NETPULSE_HOST", "0.0.0.0")
-DEFAULT_PIN = os.environ.get("NETPULSE_PIN", "1337")
+DEFAULT_PIN = os.environ.get("NETPULSE_PIN", "1984")
 
 
 def get_jwt_secret() -> str:

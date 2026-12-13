@@ -101,7 +101,7 @@ export function PinLockScreen({ onUnlocked, lanUrl }: Props) {
           <p className="text-center text-xs font-mono-tech text-rose-400 mb-4">{error}</p>
         ) : (
           <p className="text-center text-[11px] font-mono-tech text-slate-500 mb-4">
-            ENTER ACCESS PIN (DEFAULT: 1337)
+            ENTER ACCESS PIN (DEFAULT: 1984)
           </p>
         )}
 
